@@ -1,0 +1,54 @@
+{
+  "best_model": "Logistic Regression",
+  "k": 6,
+  "classes": [
+    "Dengue",
+    "Ebola",
+    "Influenza",
+    "MERS",
+    "SARS-CoV-1",
+    "SARS-CoV-2"
+  ],
+  "supports_probabilities": true,
+  "train_records": 1116,
+  "test_records": 279,
+  "vocabulary_size": 3567,
+  "holdout_metrics": {
+    "Accuracy": 1.0,
+    "Precision (macro)": 1.0,
+    "Recall (macro)": 1.0,
+    "F1 (macro)": 1.0,
+    "Precision (weighted)": 1.0,
+    "Recall (weighted)": 1.0,
+    "F1 (weighted)": 1.0,
+    "Min per-class F1": 1.0
+  },
+  "external_metrics": {
+    "Testdata-1": {
+      "n": 2624.0,
+      "Accuracy": 1.0,
+      "F1 (macro)": 1.0,
+      "F1 (weighted)": 1.0
+    },
+    "Testdata-2": {
+      "n": 996.0,
+      "Accuracy": 1.0,
+      "F1 (macro)": 1.0,
+      "F1 (weighted)": 1.0
+    },
+    "Testdata-1+2 (unique)": {
+      "n": 3404.0,
+      "Accuracy": 1.0,
+      "F1 (macro)": 1.0,
+      "F1 (weighted)": 1.0
+    }
+  },
+  "class_counts_train_file": {
+    "SARS-CoV-1": 211,
+    "MERS": 234,
+    "SARS-CoV-2": 238,
+    "Ebola": 224,
+    "Dengue": 246,
+    "Influenza": 242
+  }
+}
